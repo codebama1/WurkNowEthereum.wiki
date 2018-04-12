@@ -6,6 +6,7 @@ Needed Packages(MacOsx)
 Open Terminal. Connect to Internet. Run these commands. 
 
 •	**HomeBrew**
+
 Install Package Manager “HomeBrew” for Mac Os if you haven’t installed already.
 xcode-select --install
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
@@ -20,15 +21,15 @@ brew upgrade
 •	**Nodejs**
 Npm – brew install npm
 
-•	**Metamask **
+•	**Metamask**
 Install Metamask chrome extension and set up Rinkeby test net
 
-•**	Mist**
+•**Mist**
 Download it from https://github.com/ethereum/mist/releases
 Setup Rinkeby testnet
 Get test ether from Rinkeby faucet
 
-•	**Remix **
+•	**Remix**
 Launch  inbuilt browser IDE using remix.ethereum.org
 
 •	**Geth**
@@ -53,9 +54,7 @@ https://rinkeby.etherscan.io
 
 _This DApp is only for educational purposes and may have some bugs or uncovered important situations for production uses.__
 
-**GitHub Link
-***
-: [https://github.com/codebama1/WurkNow](https://github.com/codebama1/WurkNow)**
+GitHub Link: [https://github.com/codebama1/WurkNow](https://github.com/codebama1/WurkNow)
 
 
 **Usage:**
