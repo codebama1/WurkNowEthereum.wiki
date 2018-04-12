@@ -59,15 +59,16 @@ GitHub Link: [https://github.com/codebama1/WurkNow](https://github.com/codebama1
 
 **Usage:**
 
-* Start testrpc by invoking Ganache – in memory blockchain.
+* Start testrpc by invoking Ganache – in memory private development blockchain.
 * Clone or download this repo to a folder.
 * Open a command prompt on the repo's main directory.
 * Execute __npm install__ to install libraries.
+* Install Metamask chrome extension and import existing DEN from Ganache. This should be done every time Ganache restarts.
 * In Metamask, setup the private network in Custom RPC pointing to node where Ganache is running
 * Execute __truffle migrate__ or __truffle.cmd migrate__ on Windows.
 * Execute __npm run dev__ to start a lite-server and it will open DApp in a browser tab
 * Each employee has his own address in this contract. So Metamask should be appropriately account changed, before accessing any of the services like "Add Employee", "Punch In" or "Punch Out" in corresponding employees panel.
-* If Employee goes out of office in half an hour, his break violation count goes up i.e Punch Out - Punch In time is less than 1800 seconds, break violation count goes up and is obtained from Ethereum DB.
+* If Employee goes out of office in half an hour, his break violation count goes up i.e if Punch Out - Punch In time is less than 1800 seconds, break violation count goes up and is obtained from Ethereum DB.
 * Right now there are only 3 employees and this Dapp is MVP for Proof of concept.
 
 
