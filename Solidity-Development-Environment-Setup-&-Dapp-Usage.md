@@ -70,7 +70,7 @@ GitHub Link: [https://github.com/codebama1/WurkNow](https://github.com/codebama1
 * Each employee has his own address in this contract. So Metamask should be appropriately account changed, before accessing any of the services like "Add Employee", "Punch In" or "Punch Out" in corresponding employees panel.
 * If Employee goes out of office in half an hour, his break violation count goes up i.e if Punch Out - Punch In time is less than 1800 seconds, break violation count goes up and is obtained from Ethereum DB.
 * Right now there are only 3 employees and this Dapp is MVP for Proof of concept.
-* To execute transactions, Gas limit and gas price I usually set in metamask is 2100000 and 5 gwei. 
+* To execute transactions, Gas limit and gas price I usually set in metamask is 2100000 and 5 gwei i.e around 0.01 ether. 
 
 
 
