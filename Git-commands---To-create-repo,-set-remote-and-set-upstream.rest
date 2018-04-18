@@ -1,9 +1,15 @@
-  cd WurkNowGit/
+cd WurkNowGit/
+
 git init.
+
 git init
+
 ls
+
 git add --all
+
 ls
+
 git commit -m "Employee TimeTrack and BreakViolation Dapp"
 
 git status
