@@ -1,6 +1,6 @@
-cd WurkNowGit/
+Setup Git repository in github.com in codebama1 as "WurkNow"
 
-git init.
+cd WurkNowGit/
 
 git init
 
